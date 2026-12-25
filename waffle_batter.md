@@ -9,7 +9,7 @@
 - $1\frac{3}{4}$ Cups Milk
 - $\frac{1}{2}$ Cup Butter, melted and cooled
 - 2 Teaspoons Vanilla Extract
-- $1\frac{3}{4}$ Cups Flour
+- $1\frac{3}{4}$ Cups Flour (210g)
 - 1 Tablespoon Baking Powder
 
 ## Steps:
